@@ -6,6 +6,8 @@ Orange Juice 是一个开源的在线评测系统的 API 服务器。不包含**
 
 因为前端代码的可重用性较低，基本上是每个人部署系统时都要去修改前端，使得自己的系统与他人的不一样。
 
+> 然而我们还是做了一个[前端的 demo](https://function-x.github.io/Online-Judge-FrontEnd-Sample)。
+
 你可能会很惊讶为什么一个在线评测系统不默认包含一个**评测机**：
 
 > Orange Juice 将评测机看作一个逻辑用户。即评测机就是用户。
